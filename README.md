@@ -3,12 +3,10 @@
 Project individu mata kuliah Analisis Big Data. Mengikuti sembilan tahap siklus
 analitik big data, Jalur A: Python + BigQuery + Looker Studio.
 
-- **Nama / NIM:** [isi]
-- **Dosen pengampu:** [isi]
 - **Dataset:** Crimes - 2001 to Present, City of Chicago
   (`bigquery-public-data.chicago_crime.crime`)
-- **Dashboard:** [isi URL Looker Studio]
-- **Laporan:** [isi tautan atau nama berkas]
+- **Dashboard:** []
+- **Laporan:** []
 
 ## Struktur Repository
 
