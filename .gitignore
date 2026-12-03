@@ -1,0 +1,23 @@
+# Kredensial: jangan pernah di-commit
+*-key.json
+*service-account*.json
+credentials*.json
+client_secret*.json
+.env
+.env.*
+
+# Data lokal (data mentah tinggal di BigQuery, bukan di GitHub)
+data/
+*.csv
+*.parquet
+*.zip
+
+# Python
+__pycache__/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Sistem
+.DS_Store
+Thumbs.db
