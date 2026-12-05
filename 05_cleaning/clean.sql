@@ -1,6 +1,5 @@
 -- 05_cleaning/clean.sql
 CREATE OR REPLACE TABLE `PROJECT_ID.chicago_crime_clean.crime_clean`
-PARTITION BY TIMESTAMP_TRUNC(date, MONTH)
 CLUSTER BY primary_type, district AS
 SELECT
   unique_key, case_number, date, block, iucr, primary_type,
