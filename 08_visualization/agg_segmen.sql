@@ -1,5 +1,5 @@
 -- 08_visualization/agg_segmen.sql
-CREATE TABLE `PROJECT_ID.chicago_crime_analytics.agg_segmen`
+CREATE OR REPLACE TABLE `PROJECT_ID.chicago_crime_analytics.agg_segmen`
 CLUSTER BY location_description AS
 SELECT year AS tahun, waktu_hari, domestic_flag,
        location_description, kelompok_kejahatan,

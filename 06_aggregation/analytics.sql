@@ -1,5 +1,5 @@
 -- 06_aggregation/analytics.sql
-CREATE TABLE `PROJECT_ID.chicago_crime_analytics.crime_analytics`
+CREATE OR REPLACE TABLE `PROJECT_ID.chicago_crime_analytics.crime_analytics`
 PARTITION BY TIMESTAMP_TRUNC(date, MONTH)
 CLUSTER BY primary_type, district AS
 SELECT
@@ -24,7 +24,7 @@ LEFT JOIN `PROJECT_ID.chicago_crime_analytics.dim_kalender` AS k
 LEFT JOIN `PROJECT_ID.chicago_crime_analytics.dim_jenis_kejahatan` AS j
   ON c.primary_type = j.primary_type;
 
-CREATE TABLE `PROJECT_ID.chicago_crime_analytics.agg_bulanan`
+CREATE OR REPLACE TABLE `PROJECT_ID.chicago_crime_analytics.agg_bulanan`
 CLUSTER BY district, primary_type AS
 SELECT year AS tahun, bulan, district, primary_type, kelompok_kejahatan,
        COUNT(*) AS jumlah_insiden,
@@ -33,7 +33,7 @@ SELECT year AS tahun, bulan, district, primary_type, kelompok_kejahatan,
 FROM `PROJECT_ID.chicago_crime_analytics.crime_analytics`
 GROUP BY tahun, bulan, district, primary_type, kelompok_kejahatan;
 
-CREATE TABLE `PROJECT_ID.chicago_crime_analytics.agg_hari_jam` AS
+CREATE OR REPLACE TABLE `PROJECT_ID.chicago_crime_analytics.agg_hari_jam` AS
 SELECT year AS tahun, hari_ke, nama_hari, jam, kelompok_kejahatan,
        COUNT(*) AS jumlah_insiden,
        SUM(arrest_flag) AS jumlah_arrest

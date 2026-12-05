@@ -5,7 +5,7 @@ GROUP BY year
 ORDER BY year;
 
 -- Tabel tersaring: hanya membatasi cakupan, tidak mengubah nilai
-CREATE TABLE `PROJECT_ID.chicago_crime_stg.crime_filtered` AS
+CREATE OR REPLACE TABLE `PROJECT_ID.chicago_crime_stg.crime_filtered` AS
 SELECT * EXCEPT (updated_on, location)
 FROM `PROJECT_ID.chicago_crime_raw.crime_raw`
 WHERE year BETWEEN 2015 AND 2025;  -- sesuaikan dengan hasil pemeriksaan
