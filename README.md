@@ -3,10 +3,11 @@
 Project individu mata kuliah Analisis Big Data. Mengikuti sembilan tahap siklus
 analitik big data, Jalur A: Python + BigQuery + Looker Studio.
 
-- **Dataset:** Crimes - 2001 to Present, City of Chicago
-  (`bigquery-public-data.chicago_crime.crime`)
-- **Dashboard:** []
-- **Laporan:** []
+- **Nama / NIM:** Andi Muhammad Alfaridizi / 09021282328041
+- **Dosen pengampu:** Mukhlis Febriady, M.Kom.
+- **Dataset:** Crimes - 2001 to Present, City of Chicago (`bigquery-public-data.chicago_crime.crime`)
+- **Dashboard:** https://datastudio.google.com/reporting/5fa33835-4b5d-4b6e-b6ea-eb005b3991ad
+- **Laporan:** Analisis Pola Spasial-Temporal dan Faktor Penangkapan pada Data Kejahatan Kota Chicago Menggunakan BigQuery dan Looker Studio
 
 ## Struktur Repository
 
